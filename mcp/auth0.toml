@@ -1,0 +1,6 @@
+name = "Auth0"
+description = "Auth0's official remote Management MCP server — inspect and manage tenants, applications, APIs, Actions, and logs."
+
+[transport]
+kind = "http"
+url = "https://mcp.auth0.com/mcp/management"
