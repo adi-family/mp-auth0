@@ -1,0 +1,11 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives Auth0 Custom Webhook Log Streams, verifies the Authorization header in constant time, emits auth0.log.<type> ADI events, and optionally launches a security triage agent."
+enabled = false
+code_file = "auth0-webhook.ts"
+
+[extra]
+webhook_secret_env = "AUTH0_WEBHOOK_SECRET"
+agent = ""
+events = "f,fp,fu,limit_wc,limit_ui,fapi"
+emit_events = "true"
